@@ -1,120 +1,14 @@
 <!DOCTYPE html>
+<!-- Moved. App versions already on people's phones link here: keep this file. -->
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="ZenWall FAQ - Frequently asked questions about the ZenWall focus app.">
-    <title>FAQ - ZenWall</title>
-    <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZenWall: this page has moved</title>
+<link rel="canonical" href="https://zenwall.gebski.cloud/faq/">
+<meta http-equiv="refresh" content="0; url=https://zenwall.gebski.cloud/faq/">
 </head>
-<body>
-    <header>
-        <div class="container">
-            <a href="index.html" class="logo">Zen<span>Wall</span></a>
-            <nav>
-                <ul>
-                    <li><a href="faq.html">FAQ</a></li>
-                    <li><a href="privacy-policy.html">Privacy</a></li>
-                    <li><a href="terms-of-use.html">Terms</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-
-    <main class="page-content">
-        <div class="container">
-            <h1>Frequently Asked Questions</h1>
-            <p class="last-updated">Find answers to common questions about ZenWall</p>
-
-            <div class="faq-item">
-                <h3 class="faq-question">What is ZenWall?</h3>
-                <p class="faq-answer">ZenWall is a productivity app for iOS that helps you maintain focus by blocking your phone screen during designated focus sessions. Unlike other focus apps that simply hide content, ZenWall adds intentional friction to the unlock process, making you think twice before breaking your concentration.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3 class="faq-question">How does the unlock mechanism work?</h3>
-                <p class="faq-answer">When you want to unlock during a focus session, you'll need to enter a sequence of random numbers displayed one at a time. The default sequence is 10 digits, but you can configure this from 5 to 30 digits in settings. This creates enough friction to discourage casual phone checking while still allowing access when you genuinely need it.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3 class="faq-question">What happens if I make a mistake during unlock?</h3>
-                <p class="faq-answer">If you press the wrong number, the unlock attempt fails. However, you earn "partial unlock" time based on how many correct digits you entered. Each correct digit gives you 1 minute of unlocked access. For example, if you get 4 digits correct before making a mistake, you'll have 4 minutes of unlocked time before the screen automatically re-locks.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3 class="faq-question">Can I still receive important calls and messages?</h3>
-                <p class="faq-answer">Yes! ZenWall lets you create whitelists for both contacts and apps. Calls and messages from whitelisted contacts will come through even during focus sessions. You can also enable "repeated calls" to allow any caller through if they call twice within 3 minutes. Emergency alerts (government alerts, Amber alerts) are never blocked.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3 class="faq-question">Can I make emergency calls during a focus session?</h3>
-                <p class="faq-answer">Yes, absolutely. iOS Emergency SOS functionality is always available regardless of ZenWall's state. Your safety is never compromised. Additionally, the unlock mechanism is always completable, so you can always access your phone when truly needed.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3 class="faq-question">What types of focus sessions can I create?</h3>
-                <p class="faq-answer">ZenWall offers three session types: <strong>Timed Sessions</strong> (set a duration like 25 minutes or 2 hours), <strong>Until Time</strong> (set an end time like "until 5:00 PM"), and <strong>Indefinite</strong> (no automatic end, must be manually unlocked). You can also use the built-in Pomodoro timer for automatic work/break cycling.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3 class="faq-question">How does the Pomodoro mode work?</h3>
-                <p class="faq-answer">ZenWall's Pomodoro mode follows the classic technique: 25-minute work sessions followed by 5-minute breaks, with a longer 15-minute break after 4 sessions. During work sessions, your screen is blocked. During breaks, it automatically unlocks. All durations are customizable in settings. The app tracks your completed Pomodoros and maintains streak statistics.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3 class="faq-question">What happens if I restart my phone during a session?</h3>
-                <p class="faq-answer">ZenWall saves your session state, so if your phone restarts (due to an update, battery dying, or manual restart), your focus session will resume when the phone turns back on. Your progress is never lost.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3 class="faq-question">Can I start focus sessions from my home screen?</h3>
-                <p class="faq-answer">Yes! ZenWall includes widgets for your home screen and lock screen. The small widget lets you start your default session with one tap. The medium widget shows multiple preset durations (like 25min, 1hr, 2hr) that you can customize. Starting from a widget requires no confirmation for quick activation.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3 class="faq-question">Does ZenWall work with iOS Focus modes?</h3>
-                <p class="faq-answer">Yes, ZenWall integrates with iOS Focus modes to sync notification filtering. When you start a ZenWall session, it can automatically activate a corresponding iOS Focus mode, giving you system-level notification management alongside ZenWall's screen blocking.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3 class="faq-question">Will force-quitting the app end my session?</h3>
-                <p class="faq-answer">No. ZenWall uses iOS Screen Time APIs to maintain screen blocking even if the app is force-quit. Your focus session persists until the timer expires or you complete the unlock sequence.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3 class="faq-question">What permissions does ZenWall need?</h3>
-                <p class="faq-answer">ZenWall requires Screen Time/Family Controls access to block your screen. Notification permission is needed for session alerts. Contacts access is optional and only required if you want to whitelist specific contacts. Focus Mode access is optional for iOS Focus integration.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3 class="faq-question">Is my data private?</h3>
-                <p class="faq-answer">Yes. ZenWall stores all your data (settings, statistics, whitelists) locally on your device. We don't require an account, and we don't transmit your personal data to our servers. If you enable iCloud sync, your data syncs through Apple's secure infrastructure. See our <a href="privacy-policy.html">Privacy Policy</a> for details.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3 class="faq-question">Can I customize the unlock sequence length?</h3>
-                <p class="faq-answer">Yes. In settings, you can adjust the sequence length from 5 to 30 digits. Shorter sequences mean easier (but still friction-filled) unlocking, while longer sequences create more significant barriers. The default is 10 digits, which takes about 10-15 seconds to complete.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3 class="faq-question">Is ZenWall free?</h3>
-                <p class="faq-answer">ZenWall offers core functionality for free. Premium features may be available through in-app purchase or subscription. Check the App Store listing for current pricing details.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3 class="faq-question">How do I contact support?</h3>
-                <p class="faq-answer">For support inquiries, please email us at <a href="mailto:piotr@gebski.cloud">piotr@gebski.cloud</a>. We typically respond within 24-48 hours.</p>
-            </div>
-        </div>
-    </main>
-
-    <footer>
-        <div class="links">
-            <a href="privacy-policy.html">Privacy Policy</a>
-            <a href="terms-of-use.html">Terms of Use</a>
-            <a href="faq.html">FAQ</a>
-        </div>
-        <p class="copyright">&copy; 2025 ZenWall. All rights reserved.</p>
-    </footer>
+<body style="font: 18px/1.6 system-ui, sans-serif; margin: 3rem 1.5rem">
+<p>This page is now at <a href="https://zenwall.gebski.cloud/faq/">zenwall.gebski.cloud/faq</a>.</p>
 </body>
 </html>
